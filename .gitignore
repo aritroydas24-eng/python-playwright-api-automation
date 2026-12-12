@@ -1,0 +1,18 @@
+#virtual Environments
+venv/
+api_venv/
+.venv/
+
+#python cache
+__pycache__/
+
+#pytest cache
+.pytest_cache/
+
+## IDEs
+
+.vscode/
+
+#Allure
+allure-results/
+allure-report/
